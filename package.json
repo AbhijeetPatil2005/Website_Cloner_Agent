@@ -1,0 +1,24 @@
+{
+  "name": "website-cloner-agent",
+  "version": "1.0.0",
+  "description": "Conversational CLI agent that generates multi-file websites in a reasoning loop",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node --no-deprecation dist/index.js",
+    "dev": "node --no-deprecation ./node_modules/tsx/dist/cli.mjs src/index.ts"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "openai": "^4.73.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
